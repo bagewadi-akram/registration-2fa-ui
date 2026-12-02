@@ -25,6 +25,9 @@ PROJECT DOCUMENTATION
 README.md
 SUBMISSION/TEST_REPORT.csv
 
+TESTING
+17 test cases manually tested and reported as PASS.
+
 KNOWN LIMITATIONS
 - No real account creation.
 - No real email or SMS delivery.
@@ -33,17 +36,15 @@ KNOWN LIMITATIONS
 - This is not production authentication.
 
 GITHUB REPOSITORY:
-[ADD YOUR REPOSITORY LINK]
+https://github.com/bagewadi-akram/registration-2fa-ui
 
 GOOGLE DRIVE SUBMISSION:
-[ADD YOUR GOOGLE DRIVE LINK]
+https://drive.google.com/drive/folders/18oy9eCPIlR8vGgrTraCQI6R5eKQGmIgI?usp=drive_link
 
-PAYMENT ACKNOWLEDGMENT:
-INR 451 as specified in the assignment.
+GITHUB ACCESS
+The repository is currently private. Reviewer access must be granted separately if required.
 
-REMAINING ITEMS:
-- Final screenshots.
-- Final test report confirmation.
-- Repository and Google Drive links.
+GOOGLE DRIVE ACCESS
+The folder is intended to be shared using Anyone with the link - Viewer access.
 
 Completion Date: 02 December 2026
