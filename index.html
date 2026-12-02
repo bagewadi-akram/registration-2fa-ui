@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Harbor Workspace | Create Account</title>
+
+    <meta
+        name="description"
+        content="Create your Harbor Workspace account and verify your identity."
+    >
+
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+
+    <main class="page-wrapper">
+
+        <div class="auth-card">
+
+            <!-- Brand -->
+            <header class="brand-header">
+                <img
+                    src="logo.svg"
+                    alt="Harbor Workspace logo"
+                    class="brand-logo"
+                    width="48"
+                    height="48"
+                >
+
+                <span class="brand-name">Harbor Workspace</span>
+            </header>
+
+
+            <!-- Registration Section -->
+            <section id="registration-section">
+
+                <div class="section-heading">
+                    <span class="step-label">STEP 1 OF 2</span>
+
+                    <h1>Create your account</h1>
+
+                    <p>
+                        Get started by creating your Harbor Workspace account.
+                    </p>
+                </div>
+
+
+                <form id="registration" novalidate>
+
+                    <!-- Full Name -->
+                    <div class="form-group">
+
+                        <label for="name">Full name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            maxlength="80"
+                            aria-describedby="name-error"
+                        >
+
+                        <small
+                            class="field-error"
+                            id="name-error"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="email">Email address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            maxlength="254"
+                            aria-describedby="email-error"
+                        >
+
+                        <small
+                            class="field-error"
+                            id="email-error"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            maxlength="64"
+                            aria-describedby="password-help password-error"
+                        >
+
+                        <small class="field-help" id="password-help">
+                            Use 8–64 characters with at least one letter and one number.
+                        </small>
+
+                        <small
+                            class="field-error"
+                            id="password-error"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+
+                        <label for="confirm">Confirm password</label>
+
+                        <input
+                            type="password"
+                            id="confirm"
+                            name="confirm"
+                            placeholder="Re-enter your password"
+                            autocomplete="new-password"
+                            maxlength="64"
+                            aria-describedby="confirm-error"
+                        >
+
+                        <small
+                            class="field-error"
+                            id="confirm-error"
+                        ></small>
+
+                    </div>
+
+
+                    <!-- Terms -->
+                    <div class="terms-group">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            aria-describedby="terms-error"
+                        >
+
+                        <label for="terms">
+                            I agree to the terms of this workspace.
+                        </label>
+
+                    </div>
+
+                    <small
+                        class="field-error"
+                        id="terms-error"
+                    ></small>
+
+
+                    <!-- Submit -->
+                    <button type="submit" class="primary-button">
+                        Continue
+                        <span aria-hidden="true">→</span>
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- Verification Section -->
+            <section id="verification" hidden>
+
+                <div class="section-heading">
+
+                    <span class="step-label">STEP 2 OF 2</span>
+
+                    <h1>Verify your identity</h1>
+
+                    <p>
+                        Enter the six-digit verification code to continue.
+                    </p>
+
+                </div>
+
+
+                <form id="otp-form" novalidate>
+
+                    <div class="form-group">
+
+                        <label for="otp">Verification code</label>
+
+                        <input
+                            type="password"
+                            id="otp"
+                            name="otp"
+                            placeholder="Enter 6-digit code"
+                            inputmode="numeric"
+                            autocomplete="one-time-code"
+                            maxlength="6"
+                            aria-describedby="otp-help otp-error"
+                        >
+
+                        <small class="field-help" id="otp-help">
+                            Enter the six-digit code displayed in the local testing panel.
+                        </small>
+
+                        <small
+                            class="field-error"
+                            id="otp-error"
+                        ></small>
+
+                    </div>
+
+
+                    <button type="submit" class="primary-button">
+                        Verify code
+                        <span aria-hidden="true">→</span>
+                    </button>
+
+                </form>
+
+
+                <!-- Local Testing Panel -->
+                <div
+                    id="testing-panel"
+                    class="testing-panel"
+                    hidden
+                    aria-live="polite"
+                >
+
+                    <h2>Local testing panel</h2>
+
+                    <p>
+                        Use this dynamically generated test code to verify the UI.
+                    </p>
+
+                    <div class="test-code-container">
+
+                        <span>Test verification code</span>
+
+                        <strong id="test-code"></strong>
+
+                    </div>
+
+                    <small>
+                        This is a local testing feature, not real authentication.
+                    </small>
+
+                </div>
+
+            </section>
+
+
+            <!-- Accessible Feedback -->
+            <div
+                id="feedback"
+                class="feedback"
+                role="status"
+                aria-live="polite"
+                aria-atomic="true"
+            ></div>
+
+
+            <!-- Footer -->
+            <footer class="card-footer">
+
+                <p>
+                    Use test details only. No account is created.
+                </p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

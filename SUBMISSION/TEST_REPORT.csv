@@ -1,0 +1,18 @@
+Case_ID,Scenario,Input,Expected,Actual,Status,Evidence
+T01,Empty form,All blank,Block; field errors,Submission blocked with field errors,PASS,Manual browser test
+T02,Name whitespace,Two spaces,Block,Name validation rejects whitespace,PASS,Manual browser test
+T03,Invalid email,name@,Block,Invalid email rejected,PASS,Manual browser test
+T04,Short password,abc123,Block,Short password rejected,PASS,Manual browser test
+T05,Password no digit,abcdefgh,Block,Password without digit rejected,PASS,Manual browser test
+T06,Mismatch,Testpass123 / Testpass124,Block,Password mismatch rejected,PASS,Manual browser test
+T07,Terms unchecked,Otherwise valid,Block,Unchecked terms rejected,PASS,Manual browser test
+T08,Valid registration,Valid test details,Show verification and local challenge,Verification screen and local test code displayed,PASS,Manual browser test
+T09,Letters in OTP,ab12cd,Reject non-digits,Non-numeric characters removed,PASS,Manual browser test
+T10,Paste mixed OTP,0a12345,Only digits; max six,Only six ASCII digits retained,PASS,Manual browser test
+T11,Short OTP,123,Block,Short OTP rejected,PASS,Manual browser test
+T12,Wrong OTP,Incorrect six-digit code,Show rejection,Incorrect verification code rejected,PASS,Manual browser test
+T13,Correct OTP,Dynamically issued test code,Show verified,Successful verification displayed,PASS,Manual browser test
+T14,Replay,Reuse successful challenge via API,Reject,Previously used challenge rejected,PASS,Manual API test
+T15,Network failure,Stop server after challenge,Show error; no success,Network failure displayed without success,PASS,Manual browser test
+T16,Responsive,320 390 768 1440 widths,No overflow; usable controls,All four viewport widths checked,PASS,Manual browser test
+T17,Keyboard,Tab and submit,Visible focus and accessible errors,Keyboard navigation and validation checked,PASS,Manual browser test

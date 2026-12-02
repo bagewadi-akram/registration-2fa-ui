@@ -1,0 +1,49 @@
+HARBOR WORKSPACE
+REGISTRATION AND TWO-FACTOR VERIFICATION UI
+
+Project: Registration and 2FA Validation Interface
+Job ID: i8yOAngRtJzfKiHEpOOy
+Client: Kiran Das
+Compensation: INR 451
+Completion Date: 02 December 2026
+
+IMPLEMENTATION
+- Responsive registration interface using HTML, CSS and JavaScript.
+- Client-side registration validation.
+- Accessible field-level validation messages.
+- Local two-factor verification workflow.
+- Dynamic six-digit test code generation.
+- OTP verification through local API.
+- Challenge expiry and attempt limits.
+- Replay protection.
+- Network error handling.
+
+TECHNOLOGY
+HTML5, CSS3, Vanilla JavaScript, Python 3.
+
+PROJECT DOCUMENTATION
+README.md
+SUBMISSION/TEST_REPORT.csv
+
+KNOWN LIMITATIONS
+- No real account creation.
+- No real email or SMS delivery.
+- Local testing code is displayed for demonstration.
+- Challenge data is stored in memory.
+- This is not production authentication.
+
+GITHUB REPOSITORY:
+[ADD YOUR REPOSITORY LINK]
+
+GOOGLE DRIVE SUBMISSION:
+[ADD YOUR GOOGLE DRIVE LINK]
+
+PAYMENT ACKNOWLEDGMENT:
+INR 451 as specified in the assignment.
+
+REMAINING ITEMS:
+- Final screenshots.
+- Final test report confirmation.
+- Repository and Google Drive links.
+
+Completion Date: 02 December 2026
