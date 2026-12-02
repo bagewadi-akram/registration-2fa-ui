@@ -42,7 +42,7 @@ GOOGLE DRIVE SUBMISSION:
 https://drive.google.com/drive/folders/18oy9eCPIlR8vGgrTraCQI6R5eKQGmIgI?usp=drive_link
 
 GITHUB ACCESS
-The repository is currently private. Reviewer access must be granted separately if required.
+The repository is public and accessible to reviewers through the GitHub link.
 
 GOOGLE DRIVE ACCESS
 The folder is intended to be shared using Anyone with the link - Viewer access.
